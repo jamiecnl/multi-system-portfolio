@@ -1,0 +1,41 @@
+
+Project_JamieL.zip contains 2 files:
+
+1) notes.txt (Read me)
+
+2) FinalProject_JamieL.ipynb (Module 4: Database Clients - Final Project (MySQL/Python))
+
+
+
+Instructions:
+
+1) Open FinalProject_JamieL.ipynb in Jupyter notebook environment.
+
+2) FinalProject_JamieL.ipynb contains 3 parts for Module 4: Database Clients - Final Project:
+
+	Part 1: Set up the database.
+
+	Part 2: Implement and query stored procedures.
+
+	Part 3: Little Lemon analysis and sales report. 
+
+3) Please scroll down to view each part (ex. Part 3: Little Lemon analysis and sales report).  
+   
+   Each part is divided into:
+
+	Requirements
+	
+	Programming/Coding
+
+	Output
+
+4) Other information:
+
+	Database Name: little_lemon_db
+	
+	Username: root
+
+	Password: ""
+
+5) Thank you for reviewing!
+
